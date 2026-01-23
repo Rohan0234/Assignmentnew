@@ -1,0 +1,4 @@
+INFO Server started
+ERROR Disk full
+WARNING High memory usage
+ERROR Network failure
